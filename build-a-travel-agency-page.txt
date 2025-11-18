@@ -1,0 +1,34 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dante's Around the World Travel Agency
+  </title>
+  <meta name="description" content="Travel agency page that tells people about great destinations to visit">
+</head>
+
+<body>
+  <h1>Adventures Around The Sahara</h1>
+  <p>Take a trip to escape the rat race of life, join kindred spirits as we lead you to explore the luxuries and leisures of the Saharan region, where human life oriinated!
+  </p>
+  <h2>Packages</h2>
+    <p>
+      We have varying packages available for your selection. We can cater to varying budgets, schedules, and party sizes. 
+    </p>
+    <ul>
+      <li><a href="https://www.freecodecamp.org/learn" target="_blank">Group Travels</a></li>
+      <li><a href="https://www.freecodecamp.org/learn" target="_blank">Private Tours</a></li>
+    </ul>
+  <h2>Top Itineraries</h2>
+    <figure><a href="https://www.freecodecamp.org/learn" target="_blank"><img src="https://bestmoroccotravel.com/wp-content/webpc-passthru.php?src=https://bestmoroccotravel.com/wp-content/uploads/2025/02/Bestmoroccotravel.com-.jpg&nocache=1" alt="camel excursion tour on the deser with a guide and equipment"></a><figcaption>Travel the Beautiful Sahara!</figcaption></figure>
+    <figure><a href="https://www.freecodecamp.org/learn" target="_blank"><img src="https://silversea-discover.imgix.net/2024/01/durbancityhallSiegfriedSchnepf-934634574istockphoto-scaled.jpg?auto=compress%2Cformat&fit=scale&h=683&ixlib=php-3.3.1&w=1024&wpsize=large" alt="tropical view of durban lanscape"></a><figcaption>Discover the beauty of Durban!</figcaption></figure>
+    <figure><a href="https://www.freecodecamp.org/learn" target="_blank"><img src="https://media.kensingtontours.com/image/upload/g_auto,f_auto,q_auto,w_664,h_430,c_fill/kt/live/pictures/africa/southern-africa/madagascar/locale/madagascar-city" alt="beautiful hillside landscape of madagascar"></a><figcaption>Make incredible memories in Madagascar!</figcaption></figure>
+</body>
+
+
+</html>
+
+** end of index.html **
+
